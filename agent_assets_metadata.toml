@@ -1,0 +1,14 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "P45JJnT0cqswvL_IURhcF"
+uri = "file://artifacts/gestion-tunja/public/logo.png"
+type = "image"
+title = "Logo for Gestion Tunja"
+
+[[generated]]
+id = "49ssGKGJKWDkhh85edprH"
+uri = "file://artifacts/gestion-tunja/src/assets/hero.png"
+type = "image"
+title = "Hero image for Tunja shop"
